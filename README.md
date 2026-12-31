@@ -1,2 +1,2 @@
 # ECA1005-Microprocessor-and-microcontroller
-This is A Gitub Repo Maintained By Nithilan For the Course Microprocessor and Microcontroller
+This is A Github Repo Maintained By Nithilan For the Course Microprocessor and Microcontroller
